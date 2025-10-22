@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Flask</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Halo dari Flask!</h1>
+    <form action="/submit" method="POST">
+        <label for="name">Masukkan nama kamu:</label>
+        <input type="text" id="name" name="name" required>
+        <button type="submit">Kirim</button>
+    </form>
+</body>
+</html>
